@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Album – Fotoğraf ve videolarını albümlere çek</title>
+<meta name="description" content="Albümü oluştur, dilediğince tek seferde çek ve her çekim albümünde otomatik yerini alsın. Fotoğraf ve videoların yalnızca cihazında kalır.">
+<link rel="icon" href="img/icon.png">
+<style>
+  :root { --accent: #F07A12; --accent-dark: #D95A06; --bg: #FFF9F0; --card: #FFEFD9; --line: #FBE0BC; --text: #2E1F12; --muted: #7A5A3C; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; margin: 0; }
+  a { color: var(--accent-dark); }
+  nav.lang { max-width: 1040px; margin: 0 auto; padding: 16px 20px 0; text-align: right; font-size: 14px; }
+  header.hero { background: linear-gradient(135deg, #FFB347 0%, var(--accent) 55%, var(--accent-dark) 100%); color: #fff; }
+  .hero-inner { max-width: 1040px; margin: 0 auto; padding: 56px 20px 64px; display: flex; gap: 24px; align-items: center; }
+  .hero img.icon { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 8px 24px rgba(0,0,0,.2); flex: none; }
+  .hero h1 { margin: 0 0 8px; font-size: 40px; line-height: 1.15; }
+  .hero p { margin: 0; font-size: 19px; max-width: 620px; opacity: .95; }
+  main { max-width: 1040px; margin: 0 auto; padding: 8px 20px 64px; }
+  section { margin-top: 48px; }
+  h2 { font-size: 26px; margin: 0 0 16px; }
+  .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .shots img { width: 100%; border-radius: 20px; box-shadow: 0 6px 18px rgba(140,70,0,.18); display: block; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+  .feature { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; }
+  .feature h3 { margin: 0 0 6px; font-size: 17px; color: var(--accent-dark); }
+  .feature p { margin: 0; color: var(--muted); }
+  .cta { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px 24px; }
+  footer { border-top: 1px solid var(--line); margin-top: 56px; padding-top: 20px; font-size: 14px; color: var(--muted); }
+  hr.split { border: none; border-top: 2px solid var(--line); margin: 72px 0 0; }
+  @media (max-width: 720px) {
+    .hero-inner { flex-direction: column; text-align: center; padding: 40px 20px 48px; }
+    .hero h1 { font-size: 30px; }
+    .shots { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+<nav class="lang"><a href="#tr">Türkçe</a> · <a href="#en">English</a></nav>
+
+<!-- ===================== TÜRKÇE ===================== -->
+<div id="tr" lang="tr">
+<header class="hero">
+  <div class="hero-inner">
+    <img class="icon" src="img/icon.png" alt="Album uygulama simgesi">
+    <div>
+      <h1>Album</h1>
+      <p>Albümü oluştur, dilediğince tek seferde çek ve her çekim albümünde otomatik yerini alsın. Anıların cihazında, düzenli ve güvende kalsın.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="shots">
+      <img src="img/tr-1.jpg" alt="Albüm listesi ekranı">
+      <img src="img/tr-2.jpg" alt="Albüm içi fotoğraf ızgarası">
+      <img src="img/tr-3.jpg" alt="Albümlerde arama ve sıralama">
+      <img src="img/tr-4.jpg" alt="Çoklu seçim ve hızlı işlem">
+    </div>
+  </section>
+
+  <section>
+    <h2>Neler yapabilirsin?</h2>
+    <div class="features">
+      <div class="feature"><h3>Doğrudan albüme çek</h3><p>Uygulama içi kamerayla fotoğraf ve video çek; çektiklerin seçtiğin albüme doğrudan kaydedilir.</p></div>
+      <div class="feature"><h3>Albümlerini düzenle</h3><p>Albüm oluştur, yeniden adlandır ya da sil. Fotoğraf ve videoları albümler arasında taşı; taşırken tek adımda yeni albüm oluştur.</p></div>
+      <div class="feature"><h3>Toplu işlem</h3><p>Birden çok öğeyi aynı anda seç; taşı, paylaş ya da sil.</p></div>
+      <div class="feature"><h3>Aradığını hızla bul</h3><p>Albümlerde ve albüm içindeki medyalarda ara, ada ya da tarihe göre sırala, yalnızca fotoğrafları ya da videoları göster.</p></div>
+      <div class="feature"><h3>Görüntüle ve paylaş</h3><p>Fotoğraf ve videolarını tam ekran görüntüle, dilediğin uygulamayla paylaş.</p></div>
+      <div class="feature"><h3>Gizliliğin önce gelir</h3><p>Hesap ya da kayıt gerekmez. Fotoğrafların ve videoların yalnızca cihazında kalır, hiçbir sunucuya yüklenmez.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="cta">
+      <strong>iPhone ve Android için.</strong> Türkçe, İngilizce, İspanyolca, Fransızca, Almanca, Arapça, Çince, Hintçe ve Rusça dillerinde. Album ücretsizdir ve reklam içerir.
+    </div>
+  </section>
+
+  <footer>
+    <a href="support.html">Destek</a> · <a href="privacy-policy.html">Gizlilik Politikası</a> · <a href="mailto:ce.alican@gmail.com">ce.alican@gmail.com</a><br>
+    © 2026 Ali Can
+  </footer>
+</main>
+</div>
+
+<hr class="split">
+
+<!-- ===================== ENGLISH ===================== -->
+<div id="en" lang="en">
+<header class="hero">
+  <div class="hero-inner">
+    <img class="icon" src="img/icon.png" alt="Album app icon">
+    <div>
+      <h1>Album</h1>
+      <p>Create an album, shoot as much as you like in one go, and every shot lands in your album automatically. Your memories stay on your device, tidy and safe.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="shots">
+      <img src="img/en-1.jpg" alt="Album list screen">
+      <img src="img/en-2.jpg" alt="Photo grid inside an album">
+      <img src="img/en-3.jpg" alt="Searching and sorting albums">
+      <img src="img/en-4.jpg" alt="Multi-select and quick actions">
+    </div>
+  </section>
+
+  <section>
+    <h2>What you can do</h2>
+    <div class="features">
+      <div class="feature"><h3>Shoot straight into an album</h3><p>Take photos and videos with the built-in camera; every shot is saved directly to the album you choose.</p></div>
+      <div class="feature"><h3>Organize your albums</h3><p>Create, rename or delete albums. Move photos and videos between albums, and create a new album while moving in one step.</p></div>
+      <div class="feature"><h3>Bulk actions</h3><p>Select multiple items at once to move, share or delete them.</p></div>
+      <div class="feature"><h3>Find things fast</h3><p>Search albums and the media inside them, sort by name or date, show only photos or only videos.</p></div>
+      <div class="feature"><h3>View and share</h3><p>View your photos and videos full screen and share them with any app.</p></div>
+      <div class="feature"><h3>Privacy first</h3><p>No account or sign-up. Your photos and videos stay on your device and are never uploaded to a server.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="cta">
+      <strong>For iPhone and Android.</strong> Available in English, Turkish, Spanish, French, German, Arabic, Chinese, Hindi and Russian. Album is free and contains ads.
+    </div>
+  </section>
+
+  <footer>
+    <a href="support.html#en">Support</a> · <a href="privacy-policy.html">Privacy Policy</a> · <a href="mailto:ce.alican@gmail.com">ce.alican@gmail.com</a><br>
+    © 2026 Ali Can
+  </footer>
+</main>
+</div>
+</body>
+</html>
